@@ -4,7 +4,7 @@ Welcome to the IT-Summary-Sheet wiki!
 - :heavy_check_mark: Home **`/`**
 - :heavy_check_mark: Signin **`/signin`**
 - :heavy_check_mark: Signup **`/signup`**
-- Search **`/search`**
+- :heavy_check_mark: Search **`/search`**
 - :heavy_check_mark: Account **`/account`**
 - :heavy_check_mark: Changepassword **`/changepassword`**
 - :heavy_check_mark: Itcoin **`/itcoin`**
